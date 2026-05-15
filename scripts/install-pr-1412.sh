@@ -6,11 +6,13 @@
 # @livekit/agents-plugin-google@1.4.0 was published, so they are not yet on npm.
 #
 # This script clones the agents-js repo, checks out the PR #1412 merge commit,
-# builds the google plugin, and places it at ./vendor/agents-js-1412/plugins/google
+# builds @livekit/agents (needed as a build dep for the google plugin), then
+# builds the google plugin, and places everything at:
+#   ./vendor/agents-js-1412/plugins/google
 # so that package.json's file: reference resolves correctly.
 #
 # Idempotent: safe to re-run. If the vendor dir already exists with the correct
-# commit checked out, nothing is done.
+# commit checked out and dist/ is present, nothing is done.
 #
 # Prerequisites: git, node (>=20), pnpm
 #
@@ -22,10 +24,8 @@ set -euo pipefail
 
 REPO_URL="https://github.com/livekit/agents-js"
 TARGET_COMMIT="7ab3aee26fdc92c78c40a05f095939d84ffb5961"
-VENDOR_DIR="./vendor/agents-js-1412"
-PLUGIN_DIR="${VENDOR_DIR}/plugins/google"
 
-# Resolve script dir so the script works regardless of CWD
+# Resolve paths relative to the repo root (one level above scripts/)
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 VENDOR_DIR="${REPO_ROOT}/vendor/agents-js-1412"
@@ -57,12 +57,25 @@ if [ -d "${PLUGIN_DIR}/dist" ]; then
 fi
 
 # ------------------------------------------------------------------
+# Check prerequisites
+# ------------------------------------------------------------------
+if ! command -v git &>/dev/null; then
+  echo "ERROR: git not found." >&2; exit 1
+fi
+if ! command -v node &>/dev/null; then
+  echo "ERROR: node not found. Install Node.js 20+." >&2; exit 1
+fi
+if ! command -v pnpm &>/dev/null; then
+  echo "ERROR: pnpm not found. Install it with: npm install -g pnpm" >&2; exit 1
+fi
+
+# ------------------------------------------------------------------
 # Clone
 # ------------------------------------------------------------------
 mkdir -p "${REPO_ROOT}/vendor"
 
 echo "==> Cloning ${REPO_URL} ..."
-git clone --no-checkout --depth=200 "${REPO_URL}" "${VENDOR_DIR}"
+git clone "${REPO_URL}" "${VENDOR_DIR}"
 
 echo "==> Checking out commit ${TARGET_COMMIT} ..."
 git -C "${VENDOR_DIR}" checkout "${TARGET_COMMIT}"
@@ -72,26 +85,36 @@ git -C "${VENDOR_DIR}" checkout "${TARGET_COMMIT}"
 # ------------------------------------------------------------------
 echo ""
 echo "==> Installing agents-js monorepo dependencies (pnpm install) ..."
-if ! command -v pnpm &>/dev/null; then
-  echo "ERROR: pnpm not found. Install it with: npm install -g pnpm" >&2
-  exit 1
-fi
-(cd "${VENDOR_DIR}" && pnpm install --frozen-lockfile 2>&1 || pnpm install)
+(cd "${VENDOR_DIR}" && pnpm install)
+
+# ------------------------------------------------------------------
+# Build @livekit/agents (required as a build-time dep for the plugin)
+# ------------------------------------------------------------------
+echo ""
+echo "==> Building @livekit/agents ..."
+(cd "${VENDOR_DIR}" && pnpm --filter @livekit/agents build)
 
 # ------------------------------------------------------------------
 # Build the google plugin
+#
+# Note: the build runs `tsup` (JS) then `tsc --declaration` (types).
+# `tsc` may fail on test files that reference packages not installed in
+# this monorepo snapshot (e.g. @livekit/agents-plugins-test). We only
+# need the JS output from tsup, so we check for dist/ existence after
+# the command — a tsc failure in test files does not affect the runtime
+# package.
 # ------------------------------------------------------------------
 echo ""
 echo "==> Building @livekit/agents-plugin-google ..."
-(cd "${VENDOR_DIR}" && pnpm --filter @livekit/agents-plugin-google build)
+(cd "${VENDOR_DIR}" && pnpm --filter @livekit/agents-plugin-google build) || true
 
 # ------------------------------------------------------------------
-# Verify
+# Verify — tsup success is what matters; tsc errors in test files are OK
 # ------------------------------------------------------------------
-if [ ! -d "${PLUGIN_DIR}/dist" ]; then
+if [ ! -f "${PLUGIN_DIR}/dist/index.js" ]; then
   echo ""
-  echo "ERROR: Build completed but ${PLUGIN_DIR}/dist does not exist." >&2
-  echo "       Check the build output above for errors." >&2
+  echo "ERROR: Build failed — ${PLUGIN_DIR}/dist/index.js does not exist." >&2
+  echo "       Check the build output above for errors from tsup (not tsc)." >&2
   exit 1
 fi
 

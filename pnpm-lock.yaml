@@ -15,8 +15,8 @@ importers:
         specifier: 1.4.0
         version: 1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76)
       '@livekit/agents-plugin-google':
-        specifier: file:/tmp/agents-js-1412/plugins/google
-        version: file:../../../tmp/agents-js-1412/plugins/google(@livekit/agents@1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76))(@livekit/rtc-node@0.13.27)
+        specifier: file:./vendor/agents-js-1412/plugins/google
+        version: file:vendor/agents-js-1412/plugins/google(@livekit/agents@1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76))(@livekit/rtc-node@0.13.27)
       '@livekit/rtc-node':
         specifier: 0.13.27
         version: 0.13.27
@@ -418,8 +418,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@livekit/agents-plugin-google@file:../../../tmp/agents-js-1412/plugins/google':
-    resolution: {directory: ../../../tmp/agents-js-1412/plugins/google, type: directory}
+  '@livekit/agents-plugin-google@file:vendor/agents-js-1412/plugins/google':
+    resolution: {directory: vendor/agents-js-1412/plugins/google, type: directory}
     peerDependencies:
       '@livekit/agents': workspace:*
       '@livekit/rtc-node': 'catalog:'
@@ -1560,7 +1560,7 @@ snapshots:
   '@img/sharp-win32-x64@0.34.5':
     optional: true
 
-  '@livekit/agents-plugin-google@file:../../../tmp/agents-js-1412/plugins/google(@livekit/agents@1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76))(@livekit/rtc-node@0.13.27)':
+  '@livekit/agents-plugin-google@file:vendor/agents-js-1412/plugins/google(@livekit/agents@1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76))(@livekit/rtc-node@0.13.27)':
     dependencies:
       '@google/genai': 1.52.0
       '@livekit/agents': 1.4.0(@livekit/rtc-node@0.13.27)(typescript@5.9.3)(zod@3.25.76)
