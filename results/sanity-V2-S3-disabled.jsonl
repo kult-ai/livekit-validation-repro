@@ -1,0 +1,349 @@
+◇ injected env (2) from ../../.env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (3) from .env.local // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[driver] Starting: variant=V2 scenario=S3 runs=5 disableChatCtx=true
+[driver] LiveKit URL: ws://localhost:7880
+[driver] Gemini model: gemini-2.5-flash-native-audio-preview-12-2025
+[driver] VariantConfig: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[driver] *** SANITY BASELINE MODE: chat-ctx injection disabled ***
+
+[driver] === Run 1: variant=V2 scenario=S3 room=repro-V2-S3-0-1778624190665 disableChatCtx=true ===
+[driver] Config: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[agent] Adapter enabled for V2 — will install post-session-start
+{"level":20,"time":1778624190772,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[driver] Agent room connected: repro-V2-S3-0-1778624190665
+[driver] Session starting...
+[adapter] Installed sendClientEvent filter
+[driver] Adapter installed on session.activity.realtimeSession
+{"level":20,"time":1778624192403,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[scenarios] Connected to room: repro-V2-S3-0-1778624190665
+[scenarios] Audio track published
+[scenarios] [S3] Waiting for agent session...
+[scenarios] [S3] [Turn 1] Publishing phrase 1...
+[scenarios] [S3] Waiting for agent response (turn 1)...
+{"level":20,"time":1778624197278,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624197281,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624197288,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-3974425469151464535, variant=V2, query="What's the strongest weapon?")
+[adapter] Registered managed call: function-call-3974425469151464535
+[adapter] preparePendingGeneration for callId=function-call-3974425469151464535
+{"level":20,"time":1778624198479,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624198480,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624198481,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624198485,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 187ms
+[tts-direct] Complete: 249 frames, 4158ms
+[agent] TTS(direct): 249 frames, 4158ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-3974425469151464535
+[adapter] Cleared pendingToolCallIds for: function-call-3974425469151464535
+{"level":20,"time":1778624206642,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624206644,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:16:47.636] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 1: 393 frames, 1 blocks, ttfv=7354ms, transcript="What What's the strongest weapon? What's the strongest weapon? What's the strongest weapon?"
+[scenarios] [S3] [Turn 2] Publishing phrase 2 (dependent follow-up)...
+[scenarios] [S3] Waiting for agent response (turn 2)...
+[23:16:49.466] [33mWARN[39m (38311): [36mserver cancelled tool calls[39m
+    functionCallIds: [
+      "function-call-3974425469151464535"
+    ]
+{"level":20,"time":1778624209476,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624210231,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624210232,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-5282445502362196777, variant=V2, query="What's the strongest weapon? How do I get it?")
+[adapter] Registered managed call: function-call-5282445502362196777
+[adapter] preparePendingGeneration for callId=function-call-5282445502362196777
+{"level":20,"time":1778624211700,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624211700,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624211702,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624211703,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 139ms
+[tts-direct] Complete: 251 frames, 4155ms
+[agent] TTS(direct): 251 frames, 4155ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-5282445502362196777
+[adapter] Cleared pendingToolCallIds for: function-call-5282445502362196777
+{"level":20,"time":1778624219857,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:17:00.854] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 2: 400 frames, transcript="How do I get it? How do I get it? How do I get it?"
+[scenarios] [S3] Disconnected
+{"variant":"V2","scenario":"S3","runIndex":0,"startedAt":1778624190665,"totalMs":31300,"assistant_audio_emitted":true,"assistant_chat_ctx_updated":true,"gemini_accepts_next_turn":true,"no_duplicate_assistant_reply":true,"no_blocked_reply_authorization":true,"latency_within_bound":false,"chat_ctx_assertion_passes":false,"audioFrameCount":251,"audioDurationMs":4155,"ttfvMs":7354,"audioBlockCount":1,"followupTranscript":"How do I get it? How do I get it? How do I get it?","chatCtxAfterRun":["user","unknown","assistant","user","unknown","assistant"],"pendingToolCallIdsEmpty":true,"interruptLatencyMs":null,"slowLookupQuery":"What's the strongest weapon? How do I get it?","error":null}
+
+[driver] === Run 2: variant=V2 scenario=S3 room=repro-V2-S3-1-1778624224966 disableChatCtx=true ===
+[driver] Config: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[agent] Adapter enabled for V2 — will install post-session-start
+{"level":20,"time":1778624225091,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[driver] Agent room connected: repro-V2-S3-1-1778624224966
+[driver] Session starting...
+[adapter] Installed sendClientEvent filter
+[driver] Adapter installed on session.activity.realtimeSession
+{"level":20,"time":1778624225665,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[scenarios] Connected to room: repro-V2-S3-1-1778624224966
+[scenarios] Audio track published
+[scenarios] [S3] Waiting for agent session...
+[scenarios] [S3] [Turn 1] Publishing phrase 1...
+[scenarios] [S3] Waiting for agent response (turn 1)...
+{"level":20,"time":1778624230322,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624230324,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624230489,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624230591,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-13687217459899100156, variant=V2, query="What's the strongest weapon?")
+[adapter] Registered managed call: function-call-13687217459899100156
+[adapter] preparePendingGeneration for callId=function-call-13687217459899100156
+{"level":20,"time":1778624231996,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624231997,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624231998,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624232000,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 152ms
+[tts-direct] Complete: 254 frames, 4224ms
+[agent] TTS(direct): 254 frames, 4224ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-13687217459899100156
+[adapter] Cleared pendingToolCallIds for: function-call-13687217459899100156
+{"level":20,"time":1778624240223,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624240224,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:17:21.224] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 1: 388 frames, 1 blocks, ttfv=7583ms, transcript="What What's What's the strongest weapon? What's the strongest weapon? What's the strongest weapon?"
+[scenarios] [S3] [Turn 2] Publishing phrase 2 (dependent follow-up)...
+[scenarios] [S3] Waiting for agent response (turn 2)...
+[23:17:23.015] [33mWARN[39m (38311): [36mserver cancelled tool calls[39m
+    functionCallIds: [
+      "function-call-13687217459899100156"
+    ]
+{"level":20,"time":1778624243022,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624243842,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624243843,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-12194069522858686438, variant=V2, query="What's the strongest weapon? How do I get it?")
+[adapter] Registered managed call: function-call-12194069522858686438
+[adapter] preparePendingGeneration for callId=function-call-12194069522858686438
+{"level":20,"time":1778624245302,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624245305,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624245305,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624245307,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 173ms
+[tts-direct] Complete: 251 frames, 4188ms
+[agent] TTS(direct): 251 frames, 4188ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-12194069522858686438
+[adapter] Cleared pendingToolCallIds for: function-call-12194069522858686438
+{"level":20,"time":1778624253490,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:17:34.489] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 2: 404 frames, transcript="How do I get it? How do I get it? How do I get it?"
+[scenarios] [S3] Disconnected
+{"variant":"V2","scenario":"S3","runIndex":1,"startedAt":1778624224966,"totalMs":30544,"assistant_audio_emitted":true,"assistant_chat_ctx_updated":true,"gemini_accepts_next_turn":true,"no_duplicate_assistant_reply":true,"no_blocked_reply_authorization":true,"latency_within_bound":false,"chat_ctx_assertion_passes":false,"audioFrameCount":251,"audioDurationMs":4188,"ttfvMs":7583,"audioBlockCount":1,"followupTranscript":"How do I get it? How do I get it? How do I get it?","chatCtxAfterRun":["user","unknown","assistant","user","unknown","assistant"],"pendingToolCallIdsEmpty":true,"interruptLatencyMs":null,"slowLookupQuery":"What's the strongest weapon? How do I get it?","error":null}
+
+[driver] === Run 3: variant=V2 scenario=S3 room=repro-V2-S3-2-1778624258511 disableChatCtx=true ===
+[driver] Config: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[agent] Adapter enabled for V2 — will install post-session-start
+{"level":20,"time":1778624259564,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[driver] Agent room connected: repro-V2-S3-2-1778624258511
+[driver] Session starting...
+[adapter] Installed sendClientEvent filter
+[driver] Adapter installed on session.activity.realtimeSession
+{"level":20,"time":1778624261170,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[scenarios] Connected to room: repro-V2-S3-2-1778624258511
+[scenarios] Audio track published
+[scenarios] [S3] Waiting for agent session...
+[scenarios] [S3] [Turn 1] Publishing phrase 1...
+[scenarios] [S3] Waiting for agent response (turn 1)...
+{"level":20,"time":1778624265839,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624265841,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624266001,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624266164,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-3392800778918231472, variant=V2, query="What's the strongest weapon?")
+[adapter] Registered managed call: function-call-3392800778918231472
+[adapter] preparePendingGeneration for callId=function-call-3392800778918231472
+{"level":20,"time":1778624267509,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624267510,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624267512,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624267514,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 135ms
+[tts-direct] Complete: 244 frames, 4011ms
+[agent] TTS(direct): 244 frames, 4011ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-3392800778918231472
+[adapter] Cleared pendingToolCallIds for: function-call-3392800778918231472
+{"level":20,"time":1778624275524,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624275525,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:17:56.521] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 1: 393 frames, 1 blocks, ttfv=7570ms, transcript="What What's What's the strongest weapon? What's the strongest weapon? What's the strongest weapon?"
+[scenarios] [S3] [Turn 2] Publishing phrase 2 (dependent follow-up)...
+[scenarios] [S3] Waiting for agent response (turn 2)...
+[23:17:58.316] [33mWARN[39m (38311): [36mserver cancelled tool calls[39m
+    functionCallIds: [
+      "function-call-3392800778918231472"
+    ]
+{"level":20,"time":1778624278321,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624279166,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624279167,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-4690904260408365322, variant=V2, query="What's the strongest weapon? How do I get it?")
+[adapter] Registered managed call: function-call-4690904260408365322
+[adapter] preparePendingGeneration for callId=function-call-4690904260408365322
+{"level":20,"time":1778624280642,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624280642,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624280643,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624280646,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 145ms
+[tts-direct] Complete: 244 frames, 4020ms
+[agent] TTS(direct): 244 frames, 4020ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-4690904260408365322
+[adapter] Cleared pendingToolCallIds for: function-call-4690904260408365322
+{"level":20,"time":1778624288661,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:18:09.663] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 2: 390 frames, transcript="How do I get it? How do I get it? How do I get it?"
+[scenarios] [S3] Disconnected
+{"variant":"V2","scenario":"S3","runIndex":2,"startedAt":1778624258511,"totalMs":32221,"assistant_audio_emitted":true,"assistant_chat_ctx_updated":true,"gemini_accepts_next_turn":true,"no_duplicate_assistant_reply":true,"no_blocked_reply_authorization":true,"latency_within_bound":false,"chat_ctx_assertion_passes":false,"audioFrameCount":244,"audioDurationMs":4020,"ttfvMs":7570,"audioBlockCount":1,"followupTranscript":"How do I get it? How do I get it? How do I get it?","chatCtxAfterRun":["user","unknown","assistant","user","unknown","assistant"],"pendingToolCallIdsEmpty":true,"interruptLatencyMs":null,"slowLookupQuery":"What's the strongest weapon? How do I get it?","error":null}
+
+[driver] === Run 4: variant=V2 scenario=S3 room=repro-V2-S3-3-1778624293733 disableChatCtx=true ===
+[driver] Config: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[agent] Adapter enabled for V2 — will install post-session-start
+{"level":20,"time":1778624294832,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[driver] Agent room connected: repro-V2-S3-3-1778624293733
+[driver] Session starting...
+[adapter] Installed sendClientEvent filter
+[driver] Adapter installed on session.activity.realtimeSession
+{"level":20,"time":1778624296384,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[scenarios] Connected to room: repro-V2-S3-3-1778624293733
+[scenarios] Audio track published
+[scenarios] [S3] Waiting for agent session...
+[scenarios] [S3] [Turn 1] Publishing phrase 1...
+[scenarios] [S3] Waiting for agent response (turn 1)...
+{"level":20,"time":1778624301174,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624301176,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624301369,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-17716226136276550885, variant=V2, query="What's the strongest weapon?")
+[adapter] Registered managed call: function-call-17716226136276550885
+[adapter] preparePendingGeneration for callId=function-call-17716226136276550885
+{"level":20,"time":1778624302800,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624302801,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624302801,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624302805,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 144ms
+[tts-direct] Complete: 263 frames, 4402ms
+[agent] TTS(direct): 263 frames, 4402ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-17716226136276550885
+[adapter] Cleared pendingToolCallIds for: function-call-17716226136276550885
+{"level":20,"time":1778624311204,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624311204,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:18:32.197] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 1: 411 frames, 1 blocks, ttfv=7653ms, transcript="What What's the strongest weapon? What's the strongest weapon? What's the strongest weapon?"
+[scenarios] [S3] [Turn 2] Publishing phrase 2 (dependent follow-up)...
+[scenarios] [S3] Waiting for agent response (turn 2)...
+[23:18:33.991] [33mWARN[39m (38311): [36mserver cancelled tool calls[39m
+    functionCallIds: [
+      "function-call-17716226136276550885"
+    ]
+{"level":20,"time":1778624314001,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624314891,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624314893,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-5412630185118083203, variant=V2, query="What's the strongest weapon? How do I get it?")
+[adapter] Registered managed call: function-call-5412630185118083203
+[adapter] preparePendingGeneration for callId=function-call-5412630185118083203
+{"level":20,"time":1778624316420,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624316420,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624316421,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624316423,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 138ms
+[tts-direct] Complete: 244 frames, 4012ms
+[agent] TTS(direct): 244 frames, 4012ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-5412630185118083203
+[adapter] Cleared pendingToolCallIds for: function-call-5412630185118083203
+{"level":20,"time":1778624324429,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:18:45.432] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 2: 388 frames, transcript="How do I get it? How do I get it? How do I get it?"
+[scenarios] [S3] Disconnected
+{"variant":"V2","scenario":"S3","runIndex":3,"startedAt":1778624293733,"totalMs":32788,"assistant_audio_emitted":true,"assistant_chat_ctx_updated":true,"gemini_accepts_next_turn":true,"no_duplicate_assistant_reply":true,"no_blocked_reply_authorization":true,"latency_within_bound":false,"chat_ctx_assertion_passes":false,"audioFrameCount":244,"audioDurationMs":4012,"ttfvMs":7653,"audioBlockCount":1,"followupTranscript":"How do I get it? How do I get it? How do I get it?","chatCtxAfterRun":["user","unknown","assistant","user","unknown","assistant"],"pendingToolCallIdsEmpty":true,"interruptLatencyMs":null,"slowLookupQuery":"What's the strongest weapon? How do I get it?","error":null}
+
+[driver] === Run 5: variant=V2 scenario=S3 room=repro-V2-S3-4-1778624329522 disableChatCtx=true ===
+[driver] Config: tts=direct-captureFrame chatCtx=updateChatCtx adapter=true nonBlocking=false
+[agent] Adapter enabled for V2 — will install post-session-start
+{"level":20,"time":1778624330571,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[driver] Agent room connected: repro-V2-S3-4-1778624329522
+[driver] Session starting...
+[adapter] Installed sendClientEvent filter
+[driver] Adapter installed on session.activity.realtimeSession
+{"level":20,"time":1778624331158,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[scenarios] Connected to room: repro-V2-S3-4-1778624329522
+[scenarios] Audio track published
+[scenarios] [S3] Waiting for agent session...
+[scenarios] [S3] [Turn 1] Publishing phrase 1...
+[scenarios] [S3] Waiting for agent response (turn 1)...
+{"level":20,"time":1778624335934,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624335935,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624336054,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-15515703692365986537, variant=V2, query="What is the strongest weapon?")
+[adapter] Registered managed call: function-call-15515703692365986537
+[adapter] preparePendingGeneration for callId=function-call-15515703692365986537
+{"level":20,"time":1778624337266,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624337266,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624337267,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624337269,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 149ms
+[tts-direct] Complete: 256 frames, 4267ms
+[agent] TTS(direct): 256 frames, 4267ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-15515703692365986537
+[adapter] Cleared pendingToolCallIds for: function-call-15515703692365986537
+{"level":20,"time":1778624345535,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624345536,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:19:06.530] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 1: 406 frames, 1 blocks, ttfv=7335ms, transcript="What What's the strongest weapon? What's the strongest weapon? What's the strongest weapon?"
+[scenarios] [S3] [Turn 2] Publishing phrase 2 (dependent follow-up)...
+[scenarios] [S3] Waiting for agent response (turn 2)...
+[23:19:08.259] [33mWARN[39m (38311): [36mserver cancelled tool calls[39m
+    functionCallIds: [
+      "function-call-15515703692365986537"
+    ]
+{"level":20,"time":1778624348266,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624349164,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624349165,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[agent] slow_lookup invoked (callId=function-call-5703465478640020542, variant=V2, query="What is the strongest weapon and how do I get it?")
+[adapter] Registered managed call: function-call-5703465478640020542
+[adapter] preparePendingGeneration for callId=function-call-5703465478640020542
+{"level":20,"time":1778624350724,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624350726,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624350726,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624350728,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[tts-direct] First frame pushed at 136ms
+[tts-direct] Complete: 249 frames, 4116ms
+[agent] TTS(direct): 249 frames, 4116ms aborted=false
+[agent] disableChatCtx=true — skipping chatCtx injection (sanity baseline mode)
+[agent] slow_lookup done — returning undefined
+[adapter] Dropped plugin tool_response for managed call: function-call-5703465478640020542
+[adapter] Cleared pendingToolCallIds for: function-call-5703465478640020542
+{"level":20,"time":1778624358840,"pid":38311,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[23:19:19.836] [33mWARN[39m (38311): [36mSegmentSynchronizerImpl.markPlaybackFinished called before text/audio input is done[39m
+    textDone: false
+    audioDone: true
+[scenarios] [S3] Turn 2: 392 frames, transcript="How do I get it? How do I get it? How do I get it?"
+[scenarios] [S3] Disconnected
+{"variant":"V2","scenario":"S3","runIndex":4,"startedAt":1778624329522,"totalMs":31399,"assistant_audio_emitted":true,"assistant_chat_ctx_updated":true,"gemini_accepts_next_turn":true,"no_duplicate_assistant_reply":true,"no_blocked_reply_authorization":true,"latency_within_bound":false,"chat_ctx_assertion_passes":false,"audioFrameCount":249,"audioDurationMs":4116,"ttfvMs":7335,"audioBlockCount":1,"followupTranscript":"How do I get it? How do I get it? How do I get it?","chatCtxAfterRun":["user","unknown","assistant","user","unknown","assistant"],"pendingToolCallIdsEmpty":true,"interruptLatencyMs":null,"slowLookupQuery":"What is the strongest weapon and how do I get it?","error":null}

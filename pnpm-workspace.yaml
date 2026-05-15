@@ -1,0 +1,4 @@
+# Marks this as a standalone workspace root so `pnpm install`
+# does a local install instead of walking up to a parent workspace.
+packages:
+  - .

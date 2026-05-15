@@ -1,0 +1,25 @@
+{
+  "name": "livekit-validation-repro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone LiveKit validation reproducer — deferred-reply + record-assistant-turn flow.",
+  "scripts": {
+    "install:clean": "rm -rf node_modules pnpm-lock.yaml && pnpm install",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/driver.ts"
+  },
+  "dependencies": {
+    "@livekit/agents": "1.4.0",
+    "@livekit/agents-plugin-google": "file:./vendor/agents-js-1412/plugins/google",
+    "@livekit/rtc-node": "0.13.27",
+    "@google/genai": "1.5.0",
+    "dotenv": "^17.2.3",
+    "livekit-server-sdk": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

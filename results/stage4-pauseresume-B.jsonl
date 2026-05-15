@@ -1,0 +1,452 @@
+◇ injected env (2) from ../../.env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (3) from .env.local // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[harness] Starting: variant=B runs=10
+[harness] LiveKit URL: ws://localhost:7880
+[harness] Gemini model: gemini-2.5-flash-native-audio-preview-12-2025
+[harness] Classifier delay (B only): 800ms
+
+[harness] === Run 1: variant=B room=pause-B-0-1778624977072 ===
+{"level":20,"time":1778624977276,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-0-1778624977072
+[harness] Session starting...
+{"level":20,"time":1778624977810,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778624977819,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778624982557,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624982563,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624982566,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778624982711,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624982713,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778624982715,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624982723,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-13643750827525914941, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778624984024,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624984026,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624984026,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624984028,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778624984030,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624984050,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 803ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+[90m    at runNextTicks (node:internal/process/task_queues:60:5)[39m
+[90m    at process.processTimers (node:internal/timers:516:9)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778624984882,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624984888,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778624985534,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625003059,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625003065,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35492ms
+{"variant":"B","runIndex":0,"startedAt":1778624977072,"totalMs":39309,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":803,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 2: variant=B room=pause-B-1-1778625019382 ===
+{"level":20,"time":1778625019506,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-1-1778625019382
+[harness] Session starting...
+{"level":20,"time":1778625020620,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625020626,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625025330,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625025333,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625025335,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625025494,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625025504,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-9302660769475609317, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625026536,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625026538,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625026539,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625026540,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625026542,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625026558,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 803ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625027356,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625027358,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625028043,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625041365,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625041372,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35530ms
+{"variant":"B","runIndex":1,"startedAt":1778625019382,"totalMs":39818,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":803,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 3: variant=B room=pause-B-2-1778625062201 ===
+[harness] Agent room connected: pause-B-2-1778625062201
+{"level":20,"time":1778625063301,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Session starting...
+{"level":20,"time":1778625064458,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625069196,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625069199,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625069200,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625069433,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625069433,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-2738593919640464909, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625070575,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625070576,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625070580,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625070580,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625070583,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625070595,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 801ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625071404,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625071405,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625072007,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625075482,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625075486,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35510ms
+{"variant":"B","runIndex":2,"startedAt":1778625062201,"totalMs":40830,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":801,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 4: variant=B room=pause-B-3-1778625106033 ===
+{"level":20,"time":1778625106159,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-3-1778625106033
+[harness] Session starting...
+{"level":20,"time":1778625107284,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625111976,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625111977,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625111979,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625112180,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625112181,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-12880522817418101884, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625113230,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625113232,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625113232,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625113236,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625113238,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625113254,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 801ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625114034,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625114035,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625114570,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625122965,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625122970,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35510ms
+{"variant":"B","runIndex":3,"startedAt":1778625106033,"totalMs":39824,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":801,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 5: variant=B room=pause-B-4-1778625148858 ===
+[harness] Agent room connected: pause-B-4-1778625148858
+{"level":20,"time":1778625149912,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Session starting...
+{"level":20,"time":1778625151041,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625151051,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625155745,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625155747,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625155748,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625155911,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625155913,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-2269132090586060652, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625157100,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625157101,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625157102,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625157104,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625157106,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625157118,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 801ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625157904,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625157905,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625158840,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625168943,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625168947,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35534ms
+{"variant":"B","runIndex":4,"startedAt":1778625148858,"totalMs":40764,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":801,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 6: variant=B room=pause-B-5-1778625192624 ===
+{"level":20,"time":1778625192699,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-5-1778625192624
+[harness] Session starting...
+{"level":20,"time":1778625192839,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625192845,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625197533,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625197537,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625197538,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625197703,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625197704,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-484228919596799441, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625198880,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625198885,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625198885,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625198886,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625198889,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625198898,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 800ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625199684,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625199685,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625200518,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625200523,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625200527,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35496ms
+{"variant":"B","runIndex":5,"startedAt":1778625192624,"totalMs":38765,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":800,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 7: variant=B room=pause-B-6-1778625234390 ===
+{"level":20,"time":1778625235437,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-6-1778625234390
+[harness] Session starting...
+{"level":20,"time":1778625235566,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625235572,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625240335,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625240349,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625240349,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625240494,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625240500,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-9766049675706975364, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625241815,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625241815,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625241816,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625241817,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625241820,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625241832,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 800ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625242634,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625242635,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625243405,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625248510,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625248512,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35492ms
+{"variant":"B","runIndex":6,"startedAt":1778625234390,"totalMs":39742,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":800,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 8: variant=B room=pause-B-7-1778625277135 ===
+{"level":20,"time":1778625278231,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-7-1778625277135
+[harness] Session starting...
+{"level":20,"time":1778625279287,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625279294,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625283981,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625283981,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625283986,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625284171,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625284181,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-8932157822110164888, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625285495,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625285496,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625285499,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625285499,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625285499,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625285514,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 800ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625286299,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625286301,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625288529,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625291887,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625291889,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35500ms
+{"variant":"B","runIndex":7,"startedAt":1778625277135,"totalMs":40690,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":800,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 9: variant=B room=pause-B-8-1778625320826 ===
+{"level":20,"time":1778625321928,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-8-1778625320826
+[harness] Session starting...
+{"level":20,"time":1778625323047,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625323054,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625327732,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625327733,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625327734,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625327900,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625327900,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625327932,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625327932,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-7248195008519673312, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625329245,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625329246,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625329246,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625329246,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625329247,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625329263,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 800ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625330055,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625330057,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625330820,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625332820,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625332821,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35527ms
+{"variant":"B","runIndex":8,"startedAt":1778625320826,"totalMs":40843,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":800,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] === Run 10: variant=B room=pause-B-9-1778625364671 ===
+{"level":20,"time":1778625365802,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] Agent room connected: pause-B-9-1778625364671
+[harness] Session starting...
+{"level":20,"time":1778625366946,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[harness] User room connected
+{"level":20,"time":1778625366960,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio track published
+[harness] Publishing user phrase...
+[harness] Phrase published, waiting for agent response...
+{"level":20,"time":1778625371713,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625371716,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625371723,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625371844,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625371844,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] tool invoked (callId=function-call-2240085833661660481, variant=B)
+[harness] Variant B: pauseReplyAuthorization() returned unexpected: [90mundefined[39m
+[harness] Variant B: simulating classifier delay 800ms
+{"level":20,"time":1778625372904,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625372909,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625372911,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625372911,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778625372916,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625372959,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[harness] Calling session.say() at 802ms after tool invoke
+[harness] session.say() error: Error: trying to generate speech from text without a TTS model
+    at AgentActivity.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_activity.ts:862:13[90m)[39m
+    at doSay [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:644:23[90m)[39m
+    at <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:654:9[90m)[39m
+    at NoopContextManager.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/context/NoopContextManager.ts:20:15[90m)[39m
+    at ContextAPI.with [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@opentelemetry+api@1.9.1/node_modules/[4m@opentelemetry/api[24m/src/api/context.ts:68:42[90m)[39m
+    at AgentSession.say [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/agent_session.ts:653:28[90m)[39m
+    at Object.execute [90m(/workspace/apps/voice-bridge-repro/[39msrc/pause-resume-harness.ts:343:32[90m)[39m
+    at async <anonymous> [90m(/workspace/apps/voice-bridge-repro/[39mnode_modules/[4m.pnpm[24m/@livekit+agents@1.4.0_@livekit+rtc-node@0.13.27_typescript@5.9.3_zod@3.25.76/node_modules/[4m@livekit/agents[24m/src/voice/generation.ts:1097:22[90m)[39m
+[harness] tool returning undefined
+{"level":20,"time":1778625373719,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625373722,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625374241,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625391803,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778625391809,"pid":40951,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[harness] Audio capture done: 0 frames, 0 blocks, elapsed=35497ms
+{"variant":"B","runIndex":9,"startedAt":1778625364671,"totalMs":40865,"queued_speech_handle_drained_early":false,"speech_delivered_once":false,"first_audio_after_tool_invoke_ms":null,"tool_to_say_ms":802,"audio_arrived_before_say":false,"session_survived":true,"audioBlockCount":0,"error":"trying to generate speech from text without a TTS model"}
+
+[harness] Variant B Summary: 0/10 speech_delivered_once, 0/10 queued_speech_handle_drained_early, 10/10 session_survived
+  Run 1: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=803ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 2: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=803ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 3: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=801ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 4: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=801ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 5: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=801ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 6: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=800ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 7: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=800ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 8: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=800ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 9: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=800ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 
+  Run 10: speech_once=false early_drain=false blocks=0 timing=nullms tool_to_say=802ms audio_before_say=false survived=true err=trying to generate speech from text without a TTS 

@@ -1,0 +1,117 @@
+◇ injected env (2) from ../../.env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (3) from .env.local // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[interrupt] Starting: approach=B runs=3
+[interrupt] LiveKit URL: ws://localhost:7880
+[interrupt] Gemini model: gemini-2.5-flash-native-audio-preview-12-2025
+[interrupt] Barge-in delay: 1500ms
+[interrupt] Post-interrupt window: 3000ms
+
+[interrupt] === Run 1: approach=B room=interrupt-B-0-1778669747080 ===
+{"level":20,"time":1778669747236,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] Agent room connected: interrupt-B-0-1778669747080
+{"level":20,"time":1778669747555,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] User room connected
+{"level":20,"time":1778669747620,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Publishing user phrase...
+[interrupt] User phrase published — waiting for agent audio to start...
+{"level":20,"time":1778669752505,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669752512,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669752517,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669752523,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669752560,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] slow_lookup invoked (callId=function-call-15025689219821838907)
+[interrupt] Calling session.say(audio)...
+{"level":20,"time":1778669753801,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669753802,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669753803,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669753809,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669753812,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669753831,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669754035,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] First agent audio frame at 3498ms — waiting 1500ms before interrupt
+{"level":20,"time":1778669754172,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] session.say(audio) completed / aborted
+{"level":20,"time":1778669754560,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669754561,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Calling interrupt (approach=B) at 5040ms
+[interrupt] Approach B: session.interrupt({force: false}) called
+{"level":20,"time":1778669755712,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669757012,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669757013,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669757016,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669757017,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Approach B result: before=144 after=8 stopped=true latency=85ms
+{"approach":"B","runIndex":0,"startedAt":1778669747080,"totalMs":11629,"audio_stopped":true,"latency_ms":85,"frames_before_interrupt":144,"frames_after_interrupt":8,"speech_handle_obtained":true,"interrupt_method_exists":true,"runtime_method_signatures":["session.interrupt(options?: {force?: boolean}): Future<void>","speechHandle.interrupt(force?: boolean): SpeechHandle","speechHandle.waitForPlayout(): Promise<void>","speechHandle.interrupted (property, value=false)","speechHandle.done(): boolean","speechHandle.allowInterruptions (settable property)"],"error":null}
+
+[interrupt] === Run 2: approach=B room=interrupt-B-1-1778669761712 ===
+{"level":20,"time":1778669762765,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] Agent room connected: interrupt-B-1-1778669761712
+{"level":20,"time":1778669762894,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] User room connected
+{"level":20,"time":1778669762907,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Publishing user phrase...
+[interrupt] User phrase published — waiting for agent audio to start...
+{"level":20,"time":1778669767595,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669767598,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669767602,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669767798,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669767799,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] slow_lookup invoked (callId=function-call-9071180652708867025)
+[interrupt] Calling session.say(audio)...
+{"level":20,"time":1778669769227,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769230,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769230,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769230,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669769236,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769266,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669769426,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769557,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] First agent audio frame at 3642ms — waiting 1500ms before interrupt
+[interrupt] session.say(audio) completed / aborted
+{"level":20,"time":1778669769858,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669769860,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Calling interrupt (approach=B) at 5173ms
+[interrupt] Approach B: session.interrupt({force: false}) called
+{"level":20,"time":1778669771106,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669772011,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669772014,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669772014,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669772015,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Approach B result: before=141 after=8 stopped=true latency=77ms
+{"approach":"B","runIndex":1,"startedAt":1778669761712,"totalMs":12408,"audio_stopped":true,"latency_ms":77,"frames_before_interrupt":141,"frames_after_interrupt":8,"speech_handle_obtained":true,"interrupt_method_exists":true,"runtime_method_signatures":["session.interrupt(options?: {force?: boolean}): Future<void>","speechHandle.interrupt(force?: boolean): SpeechHandle","speechHandle.waitForPlayout(): Promise<void>","speechHandle.interrupted (property, value=false)","speechHandle.done(): boolean","speechHandle.allowInterruptions (settable property)"],"error":null}
+
+[interrupt] === Run 3: approach=B room=interrupt-B-2-1778669777120 ===
+{"level":20,"time":1778669777250,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] Agent room connected: interrupt-B-2-1778669777120
+{"level":20,"time":1778669778321,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"Connect callback received"}
+[interrupt] User room connected
+[interrupt] Publishing user phrase...
+[interrupt] User phrase published — waiting for agent audio to start...
+{"level":20,"time":1778669783010,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669783012,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669783013,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669783173,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669783178,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] slow_lookup invoked (callId=function-call-12718830545655027610)
+[interrupt] Calling session.say(audio)...
+{"level":20,"time":1778669784451,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669784452,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669784453,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669784454,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669784456,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669784469,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+{"level":20,"time":1778669784669,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669784797,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming text stream due to no handler for topic: lk.transcription"}
+[interrupt] First agent audio frame at 3428ms — waiting 1500ms before interrupt
+[interrupt] session.say(audio) completed / aborted
+{"level":20,"time":1778669785036,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669785038,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Calling interrupt (approach=B) at 4978ms
+[interrupt] Approach B: session.interrupt({force: false}) called
+{"level":20,"time":1778669786316,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669788027,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669788036,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669788037,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+{"level":20,"time":1778669788040,"pid":91402,"hostname":"voice","name":"lk-rtc","msg":"ignoring incoming byte stream due to no handler for topic: lk.agent.session"}
+[interrupt] Approach B result: before=140 after=6 stopped=true latency=61ms
+{"approach":"B","runIndex":2,"startedAt":1778669777120,"totalMs":12216,"audio_stopped":true,"latency_ms":61,"frames_before_interrupt":140,"frames_after_interrupt":6,"speech_handle_obtained":true,"interrupt_method_exists":true,"runtime_method_signatures":["session.interrupt(options?: {force?: boolean}): Future<void>","speechHandle.interrupt(force?: boolean): SpeechHandle","speechHandle.waitForPlayout(): Promise<void>","speechHandle.interrupted (property, value=false)","speechHandle.done(): boolean","speechHandle.allowInterruptions (settable property)"],"error":null}
